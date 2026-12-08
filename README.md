@@ -12,12 +12,6 @@
 3. Generated CPU load: `stress --cpu 2 --timeout 900`
 4. The alarm went to IN ALARM and I received the email alert
 
-## Screenshots
-See the `screenshots` folder:
-- `01-alarm-list.png` - alarm and its condition
-- `03-alarm-graph.png` - CPU spike crossing the 70% threshold
-- `04-alarm-email.png` - email alert received
-- `05-alarm-history.png` - state changes with timestamps
 
 ## What I learned
 - How CloudWatch metrics, alarms and SNS work together
@@ -26,3 +20,10 @@ See the `screenshots` folder:
 
 ## Incident report
 See `RCA.md`.
+
+## Screenshots
+
+![Alarm list](screenshots/01-alarm-list.png)
+![CPU graph](screenshots/03-alarm-graph.png)
+![Alarm email](screenshots/04-alarm-email.png)
+![Alarm history](screenshots/05-alarm-history.png)
